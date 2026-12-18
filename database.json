@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-18T15:57:47.327858",
+  "last_updated": "2026-12-18T15:59:19.805126",
   "images": {
     "tv-233969": {
       "poster": {
@@ -2796,6 +2796,14 @@
         "sha": "bdfe85e228304ee5d4245e9296073d9d9769b06e",
         "size": 195542,
         "url": "https://raw.githubusercontent.com/Liu1443452494/emby_media_image2/main/images/movie-1283515/poster.jpg"
+      }
+    },
+    "movie-8818": {
+      "poster": {
+        "repo_url": "https://github.com/Liu1443452494/emby_media_image2",
+        "sha": "0e9b89daae8af05f003cdb8733e9af99bf9f10d3",
+        "size": 206673,
+        "url": "https://raw.githubusercontent.com/Liu1443452494/emby_media_image2/main/images/movie-8818/poster.jpg"
       }
     }
   }
